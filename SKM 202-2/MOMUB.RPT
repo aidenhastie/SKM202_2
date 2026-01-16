@@ -1,0 +1,80 @@
+Jun 04, 2008     08:58:04                 UNBALANCED MOMENTARY DUTY PAGE    1
+                                                                                 
+                                                                                 
+                                                                                 
+  
+       U N B A L A N C E D   M O M E N T A R Y   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+   LOCATION     FAULT       E/Z    X/R  EQUIVALENT       MOMENTARY FAULT DUTIES
+   VOLTAGE      TYPE        KA          IMPEDANCE (PU)   E/Z * 1.6  @ 0.5 CYCLE
+ ==============================================================================
+
+                 3P Duty:  14.65   13.4 Z1=   0.9471       23.45      21.98
+ 5KV MCC#1      SLG DUTY:   0.60    0.0 Z2=   0.9293        0.96       0.60
+   4160.     VOLTS LN/LN:  12.81        Z0=  69.3876
+               LN/LN/GND:  12.96 (    0.30 GND RETURN KA)
+
+                 3P Duty:  11.25    1.5 Z1=   1.2332       18.01      11.45
+ B-T-SHOP-PRI   SLG DUTY:   0.58    0.0 Z2=   1.2173        0.93       0.58
+   4160.     VOLTS LN/LN:   9.81        Z0=  70.3065
+               LN/LN/GND:   9.93 (    0.29 GND RETURN KA)
+
+                 3P Duty:  14.01    6.7 Z1=   0.9907       22.42      18.72
+ B-T3A-PRI      SLG DUTY:   0.60    0.0 Z2=   0.9728        0.95       0.60
+   4160.     VOLTS LN/LN:  12.24        Z0=  69.5080
+               LN/LN/GND:  12.39 (    0.30 GND RETURN KA)
+
+                 3P Duty:  13.97    6.5 Z1=   0.9938       22.34      18.56
+ B-T3B-PRI      SLG DUTY:   0.60    0.0 Z2=   0.9760        0.95       0.60
+   4160.     VOLTS LN/LN:  12.20        Z0=  69.5139
+               LN/LN/GND:  12.35 (    0.30 GND RETURN KA)
+
+                 3P Duty:  14.78   14.7 Z1=   0.9387       23.66      22.44
+ MSB-1          SLG DUTY:   0.60    0.0 Z2=   0.9209        0.96       0.60
+   4160.     VOLTS LN/LN:  12.93        Z0=  69.3740
+               LN/LN/GND:  13.07 (    0.30 GND RETURN KA)
+
+                 3P Duty:   8.25    8.0 Z1=   0.2799       13.20      11.42
+ T1-PRI         SLG DUTY:   7.05    7.7 Z2=   0.2792       11.28       9.67
+  25000.     VOLTS LN/LN:   7.15        Z0=   0.4240
+               LN/LN/GND:   7.80 (    6.14 GND RETURN KA)
+
+                 3P Duty:  14.80   14.7 Z1=   0.9378       23.68      22.46
+ T1-SEC         SLG DUTY:   0.60    0.0 Z2=   0.9201        0.96       0.60
+   4160.     VOLTS LN/LN:  12.94        Z0=  69.3745
+               LN/LN/GND:  13.09 (    0.30 GND RETURN KA)
+
+                 3P Duty:   8.29    8.7 Z1=   0.2785       13.27      11.64
+ UTIL SWGR      SLG DUTY:   7.10    8.4 Z2=   0.2777       11.35       9.90
+  25000.     VOLTS LN/LN:   7.19        Z0=   0.4202
+               LN/LN/GND:   7.84 (    6.19 GND RETURN KA)
+Jun 04, 2008     08:58:04                 UNBALANCED MOMENTARY DUTY PAGE    2
+                                                                                 
+                                                                                 
+                                                                                 
+  
+           M O M E N T A R Y   D U T Y   S U M M A R Y   R E P O R T
+                       PRE FAULT VOLTAGE: 1.0000
+                       MODEL TRANSFORMER TAPS: NO 
+                       SOLUTION METHOD       : E/Z
+ ==============================================================================
+   BUS RECORD      VOLTAGE     * 3  P H A S E *      * * * SLG * * *
+    NO NAME          L-L            KA      X/R         KA       X/R
+ ==============================================================================
+
+ 5KV MCC#1          4160.        21.977   13.36        0.598    0.03
+ B-T-SHOP-PRI       4160.        11.445    1.54        0.581    0.03
+ B-T3A-PRI          4160.        18.719    6.72        0.596    0.03
+ B-T3B-PRI          4160.        18.559    6.55        0.596    0.03
+ MSB-1              4160.        22.439   14.68        0.599    0.03
+  
+ T1-PRI            25000.        11.419    8.05        9.668    7.67
+ T1-SEC             4160.        22.455   14.65        0.599    0.03
+ UTIL SWGR         25000.        11.639    8.68        9.896    8.38
+
+   15 FAULTED BUSES,   70 BRANCHES,   15 CONTRIBUTIONS
+ UNBALANCED FAULTS REQUESTED
+
+ *** SHORT CIRCUIT STUDY COMPLETE ***

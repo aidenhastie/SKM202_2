@@ -1,0 +1,328 @@
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    1
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  5KV MCC#1      3P Duty:  11.75 KA  X/R:    13.4 Z1(PU):       1.18126
+   VOLTS:  4160.0    SLG:   0.60 KA  X/R:     0.0 Z2(PU):       1.18127
+                   LN/LN:  10.17                  Z0(PU):      69.47977
+               LN/LN/GND:  10.32                  GND RETURN:   0.30 KA
+
+  B-T-SHOP-PRI   3P Duty:   9.63 KA  X/R:     1.5 Z1(PU):       1.44143
+   VOLTS:  4160.0    SLG:   0.58 KA  X/R:     0.0 Z2(PU):       1.44126
+                   LN/LN:   8.34                  Z0(PU):      70.40587
+               LN/LN/GND:   8.46                  GND RETURN:   0.29 KA
+
+  B-T3A-PRI      3P Duty:  11.33 KA  X/R:     6.7 Z1(PU):       1.22474
+   VOLTS:  4160.0    SLG:   0.59 KA  X/R:     0.0 Z2(PU):       1.22473
+                   LN/LN:   9.81                  Z0(PU):      69.60341
+               LN/LN/GND:   9.96                  GND RETURN:   0.30 KA
+
+  B-T3B-PRI      3P Duty:  11.31 KA  X/R:     6.5 Z1(PU):       1.22717
+   VOLTS:  4160.0    SLG:   0.59 KA  X/R:     0.0 Z2(PU):       1.22716
+                   LN/LN:   9.79                  Z0(PU):      69.60941
+               LN/LN/GND:   9.94                  GND RETURN:   0.30 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    2
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  BUS-PLUG#1     3P Duty:  16.81 KA  X/R:     2.9 Z1(PU):       5.72272
+   VOLTS:   600.0    SLG:   9.06 KA  X/R:     1.1 Z2(PU):       5.72262
+                   LN/LN:  14.56                  Z0(PU):      21.76237
+               LN/LN/GND:  16.29                  GND RETURN:   5.97 KA
+
+  BUS-PLUG#2     3P Duty:   8.03 KA  X/R:     1.0 Z1(PU):      11.98848
+   VOLTS:   600.0    SLG:   1.29 KA  X/R:     0.6 Z2(PU):      11.98821
+                   LN/LN:   6.95                  Z0(PU):     201.64326
+               LN/LN/GND:   7.07                  GND RETURN:   0.70 KA
+
+  CRITICAL-LD    3P Duty:  20.50 KA  X/R:     6.5 Z1(PU):       4.69503
+   VOLTS:   600.0    SLG:  22.05 KA  X/R:     6.1 Z2(PU):       4.69501
+                   LN/LN:  17.75                  Z0(PU):       3.70078
+               LN/LN/GND:  21.58                  GND RETURN:  23.87 KA
+
+  CRT-PNL-#1     3P Duty:  18.74 KA  X/R:     3.4 Z1(PU):       5.13482
+   VOLTS:   600.0    SLG:  19.26 KA  X/R:     3.0 Z2(PU):       5.13474
+                   LN/LN:  16.23                  Z0(PU):       4.74176
+               LN/LN/GND:  19.59                  GND RETURN:  19.77 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    3
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  CRT-PNL-#2     3P Duty:  18.74 KA  X/R:     3.4 Z1(PU):       5.13482
+   VOLTS:   600.0    SLG:  19.26 KA  X/R:     3.0 Z2(PU):       5.13474
+                   LN/LN:  16.23                  Z0(PU):       4.74176
+               LN/LN/GND:  19.59                  GND RETURN:  19.77 KA
+
+  CRT-PNL-#3     3P Duty:  18.74 KA  X/R:     3.4 Z1(PU):       5.13482
+   VOLTS:   600.0    SLG:  19.26 KA  X/R:     3.0 Z2(PU):       5.13474
+                   LN/LN:  16.23                  Z0(PU):       4.74176
+               LN/LN/GND:  19.59                  GND RETURN:  19.77 KA
+
+  DIST-PNL-A     3P Duty:  20.10 KA  X/R:     5.9 Z1(PU):       4.78799
+   VOLTS:   600.0    SLG:  21.38 KA  X/R:     5.5 Z2(PU):       4.78796
+                   LN/LN:  17.40                  Z0(PU):       3.92851
+               LN/LN/GND:  21.05                  GND RETURN:  22.83 KA
+
+  DRIVE-BUS      3P Duty:   3.04 KA  X/R:     3.6 Z1(PU):      39.57005
+   VOLTS:   480.0    SLG:   3.27 KA  X/R:     3.6 Z2(PU):      39.56997
+                   LN/LN:   2.63                  Z0(PU):      31.26607
+               LN/LN/GND:   3.17                  GND RETURN:   3.53 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    4
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  FACIL-BUSDUCT  3P Duty:  18.39 KA  X/R:     4.3 Z1(PU):       5.23109
+   VOLTS:   600.0    SLG:  18.67 KA  X/R:     4.0 Z2(PU):       5.23104
+                   LN/LN:  15.93                  Z0(PU):       5.00799
+               LN/LN/GND:  18.83                  GND RETURN:  18.94 KA
+
+  LTG-PNL-#1     3P Duty:  19.67 KA  X/R:     4.6 Z1(PU):       4.89148
+   VOLTS:   600.0    SLG:  20.70 KA  X/R:     4.2 Z2(PU):       4.89144
+                   LN/LN:  17.04                  Z0(PU):       4.16980
+               LN/LN/GND:  20.65                  GND RETURN:  21.83 KA
+
+  LTG-PNL-#2     3P Duty:   7.96 KA  X/R:     0.7 Z1(PU):      12.09506
+   VOLTS:   600.0    SLG:   6.82 KA  X/R:     0.7 Z2(PU):      12.09474
+                   LN/LN:   6.89                  Z0(PU):      18.12983
+               LN/LN/GND:   7.59                  GND RETURN:   5.97 KA
+
+  LTG-PNL-#3     3P Duty:   7.71 KA  X/R:     0.8 Z1(PU):      12.48530
+   VOLTS:   600.0    SLG:   5.21 KA  X/R:     0.6 Z2(PU):      12.48498
+                   LN/LN:   6.67                  Z0(PU):      31.07236
+               LN/LN/GND:   7.40                  GND RETURN:   3.89 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    5
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  LTG-PNL-#4     3P Duty:   7.96 KA  X/R:     0.7 Z1(PU):      12.09506
+   VOLTS:   600.0    SLG:   6.82 KA  X/R:     0.7 Z2(PU):      12.09474
+                   LN/LN:   6.89                  Z0(PU):      18.12983
+               LN/LN/GND:   7.59                  GND RETURN:   5.97 KA
+
+  LTG-PNL-#5     3P Duty:   8.01 KA  X/R:     0.7 Z1(PU):      12.01951
+   VOLTS:   600.0    SLG:   6.87 KA  X/R:     0.7 Z2(PU):      12.01919
+                   LN/LN:   6.93                  Z0(PU):      17.99449
+               LN/LN/GND:   7.64                  GND RETURN:   6.01 KA
+
+  LTG-PNL-#6     3P Duty:   7.15 KA  X/R:     0.9 Z1(PU):      13.45404
+   VOLTS:   600.0    SLG:   5.95 KA  X/R:     1.0 Z2(PU):      13.45376
+                   LN/LN:   6.19                  Z0(PU):      21.60655
+               LN/LN/GND:   6.63                  GND RETURN:   5.09 KA
+
+  MACH-#1        3P Duty:   9.02 KA  X/R:     0.7 Z1(PU):      10.67275
+   VOLTS:   600.0    SLG:   5.44 KA  X/R:     0.6 Z2(PU):      10.67243
+                   LN/LN:   7.81                  Z0(PU):      31.88157
+               LN/LN/GND:   8.26                  GND RETURN:   3.88 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    6
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  MACH-#2        3P Duty:   5.40 KA  X/R:     0.6 Z1(PU):      17.81463
+   VOLTS:   600.0    SLG:   1.17 KA  X/R:     0.5 Z2(PU):      17.81428
+                   LN/LN:   4.68                  Z0(PU):     212.01566
+               LN/LN/GND:   4.72                  GND RETURN:   0.65 KA
+
+  MCC#1A         3P Duty:  15.19 KA  X/R:     5.7 Z1(PU):       7.91783
+   VOLTS:   480.0    SLG:   0.01 KA  X/R:     0.0 Z2(PU):       7.91779
+                   LN/LN:  13.16                  Z0(PU):   72136.77344
+               LN/LN/GND:  13.16                  GND RETURN:   0.00 KA
+
+  MCC#1B         3P Duty:  15.16 KA  X/R:     5.6 Z1(PU):       7.93335
+   VOLTS:   480.0    SLG:   0.00 KA  X/R:     0.0 Z2(PU):       7.93331
+                   LN/LN:  13.13                  Z0(PU):   72170.11719
+               LN/LN/GND:  13.13                  GND RETURN:   0.00 KA
+
+  MCC#2A         3P Duty:  19.24 KA  X/R:     5.4 Z1(PU):       5.00151
+   VOLTS:   600.0    SLG:  19.97 KA  X/R:     4.9 Z2(PU):       5.00147
+                   LN/LN:  16.66                  Z0(PU):       4.45379
+               LN/LN/GND:  19.89                  GND RETURN:  20.76 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    7
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  MSB-1          3P Duty:  11.85 KA  X/R:    14.7 Z1(PU):       1.17151
+   VOLTS:  4160.0    SLG:   0.60 KA  X/R:     0.0 Z2(PU):       1.17152
+                   LN/LN:  10.26                  Z0(PU):      69.46535
+               LN/LN/GND:  10.41                  GND RETURN:   0.30 KA
+
+  PANEL-C        3P Duty:   3.76 KA  X/R:     2.6 Z1(PU):      73.90544
+   VOLTS:   208.0    SLG:   3.83 KA  X/R:     2.6 Z2(PU):      73.90533
+                   LN/LN:   3.25                  Z0(PU):      69.53635
+               LN/LN/GND:   3.79                  GND RETURN:   3.91 KA
+
+  PNL-300        3P Duty:  18.19 KA  X/R:     3.5 Z1(PU):       5.29110
+   VOLTS:   600.0    SLG:  18.40 KA  X/R:     3.1 Z2(PU):       5.29103
+                   LN/LN:  15.75                  Z0(PU):       5.12508
+               LN/LN/GND:  18.76                  GND RETURN:  18.59 KA
+
+  PNL-EX         3P Duty:   7.02 KA  X/R:     3.4 Z1(PU):      39.52367
+   VOLTS:   208.0    SLG:   7.48 KA  X/R:     3.4 Z2(PU):      39.52360
+                   LN/LN:   6.08                  Z0(PU):      32.26294
+               LN/LN/GND:   7.29                  GND RETURN:   8.00 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    8
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  SHOP           3P Duty:  10.47 KA  X/R:     3.5 Z1(PU):      11.48834
+   VOLTS:   480.0    SLG:  10.88 KA  X/R:     3.6 Z2(PU):      11.48826
+                   LN/LN:   9.07                  Z0(PU):      10.20542
+               LN/LN/GND:  10.60                  GND RETURN:  11.31 KA
+
+  SUB-2A         3P Duty:  21.04 KA  X/R:     7.4 Z1(PU):       4.57241
+   VOLTS:   600.0    SLG:  23.01 KA  X/R:     7.1 Z2(PU):       4.57240
+                   LN/LN:  18.23                  Z0(PU):       3.39999
+               LN/LN/GND:  22.32                  GND RETURN:  25.38 KA
+
+  SUB-2B         3P Duty:  21.05 KA  X/R:     7.5 Z1(PU):       4.57176
+   VOLTS:   600.0    SLG:  23.01 KA  X/R:     7.2 Z2(PU):       4.57175
+                   LN/LN:  18.23                  Z0(PU):       3.39999
+               LN/LN/GND:  22.33                  GND RETURN:  25.39 KA
+
+  SUB-3A         3P Duty:  15.57 KA  X/R:     6.1 Z1(PU):       7.72430
+   VOLTS:   480.0    SLG:   0.01 KA  X/R:     0.0 Z2(PU):       7.72428
+                   LN/LN:  13.49                  Z0(PU):   72136.53125
+               LN/LN/GND:  13.49                  GND RETURN:   0.00 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE    9
+                                                                                 
+                                                                                 
+                                                                                 
+  
+    U N B A L A N C E D   3 0   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+
+  SUB-3B         3P Duty:  15.57 KA  X/R:     6.1 Z1(PU):       7.72681
+   VOLTS:   480.0    SLG:   0.00 KA  X/R:     0.0 Z2(PU):       7.72678
+                   LN/LN:  13.48                  Z0(PU):   72169.86719
+               LN/LN/GND:  13.48                  GND RETURN:   0.00 KA
+
+  T1-PRI         3P Duty:   7.97 KA  X/R:     8.0 Z1(PU):       0.28981
+   VOLTS: 25000.0    SLG:   6.90 KA  X/R:     7.7 Z2(PU):       0.28981
+                   LN/LN:   6.90                  Z0(PU):       0.42400
+               LN/LN/GND:   7.55                  GND RETURN:   6.09 KA
+
+  T1-SEC         3P Duty:  11.87 KA  X/R:    14.7 Z1(PU):       1.16966
+   VOLTS:  4160.0    SLG:   0.60 KA  X/R:     0.0 Z2(PU):       1.16967
+                   LN/LN:  10.28                  Z0(PU):      69.46616
+               LN/LN/GND:  10.42                  GND RETURN:   0.30 KA
+
+  UTIL SWGR      3P Duty:   8.01 KA  X/R:     8.7 Z1(PU):       0.28824
+   VOLTS: 25000.0    SLG:   6.95 KA  X/R:     8.4 Z2(PU):       0.28824
+                   LN/LN:   6.94                  Z0(PU):       0.42016
+               LN/LN/GND:   7.59                  GND RETURN:   6.14 KA
+Jun 04, 2008     08:58:04                 UNBALANCED 30 CYCLES DUTY PAGE   10
+                                                                                 
+                                                                                 
+                                                                                 
+  
+        3 0   C Y C L E S   F A U L T   S T U D Y   S U M M A R Y
+                       PRE FAULT VOLTAGE: 1.0000
+                       MODEL TRANSFORMER TAPS: NO 
+   BUS RECORD      VOLTAGE  A V A I L A B L E   F A U L T   D U T I E S  (KA)
+    NO NAME          L-L      3 PHASE      X/R    LINE/GRND      X/R
+ ==============================================================================
+
+ 5KV MCC#1          4160.     11.749      13.36      0.596       0.03
+ B-T-SHOP-PRI       4160.      9.628       1.54      0.579       0.03
+ B-T3A-PRI          4160.     11.332       6.72      0.594       0.03
+ B-T3B-PRI          4160.     11.309       6.55      0.594       0.03
+ BUS-PLUG#1          600.     16.815       2.86      9.064       1.10
+  
+ BUS-PLUG#2          600.      8.026       1.02      1.286       0.58
+ CRITICAL-LD         600.     20.495       6.45     22.054       6.10
+ CRT-PNL-#1          600.     18.740       3.40     19.255       3.02
+ CRT-PNL-#2          600.     18.740       3.40     19.255       3.02
+ CRT-PNL-#3          600.     18.740       3.40     19.255       3.02
+  
+ DIST-PNL-A          600.     20.097       5.91     21.380       5.53
+ DRIVE-BUS           480.      3.040       3.56      3.268       3.55
+ FACIL-BUSDUCT       600.     18.395       4.26     18.667       3.97
+ LTG-PNL-#1          600.     19.672       4.64     20.701       4.21
+ LTG-PNL-#2          600.      7.956       0.73      6.823       0.71
+  
+ LTG-PNL-#3          600.      7.707       0.79      5.209       0.56
+ LTG-PNL-#4          600.      7.956       0.73      6.823       0.71
+ LTG-PNL-#5          600.      8.006       0.73      6.869       0.71
+ LTG-PNL-#6          600.      7.152       0.95      5.951       0.99
+ MACH-#1             600.      9.016       0.71      5.435       0.62
+  
+ MACH-#2             600.      5.401       0.63      1.166       0.54
+ MCC#1A              480.     15.191       5.72      0.005       0.01
+ MCC#1B              480.     15.161       5.61      0.005       0.01
+ MCC#2A              600.     19.239       5.43     19.973       4.92
+ MSB-1              4160.     11.847      14.68      0.597       0.03
+  
+ PANEL-C             208.      3.756       2.61      3.831       2.62
+ PNL-300             600.     18.186       3.45     18.395       3.09
+ PNL-EX              208.      7.023       3.43      7.481       3.42
+ SHOP                480.     10.470       3.49     10.876       3.62
+ SUB-2A              600.     21.045       7.40     23.012       7.14
+  
+ SUB-2B              600.     21.048       7.49     23.015       7.18
+ SUB-3A              480.     15.572       6.12      0.005       0.01
+ SUB-3B              480.     15.567       6.07      0.005       0.01
+ T1-PRI            25000.      7.969       8.05      6.903       7.67
+ T1-SEC             4160.     11.866      14.65      0.597       0.03
+  
+ UTIL SWGR         25000.      8.012       8.68      6.952       8.38
+ UNBALANCED FAULTS REQUESTED
+
+ *** SHORT CIRCUIT STUDY COMPLETE ***

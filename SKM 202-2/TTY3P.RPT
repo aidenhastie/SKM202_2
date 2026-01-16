@@ -1,0 +1,197 @@
+Jun 04, 2008     08:58:04                THREE PHASE 30 CYCLES DUTY PAGE    1
+                                                                                 
+                                                                                 
+                                                                                 
+  
+   T H R E E   P H A S E   30   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  5KV MCC#1      3P Duty:   11.749 KA AT  -85.12 DEG (  84.66 MVA)  X/R:    13.36
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0174 + J  0.2037  OHMS
+                 CONTRIBUTIONS:  MSB-1             11.749 KA      ANG:   -85.12
+                 CONTRIBUTIONS:  GEN-3              2.073 KA      ANG:   -88.69
+                 CONTRIBUTIONS:  GEN-1              1.196 KA      ANG:   -88.51
+                 CONTRIBUTIONS:  GEN-2              1.196 KA      ANG:   -88.51
+
+  B-T-SHOP-PRI   3P Duty:    9.628 KA AT  -61.18 DEG (  69.38 MVA)  X/R:     1.54
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.1202 + J  0.2186  OHMS
+                 CONTRIBUTIONS:  MSB-1              9.628 KA      ANG:   -61.18
+
+  B-T3A-PRI      3P Duty:   11.332 KA AT  -81.73 DEG (  81.65 MVA)  X/R:     6.72
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0305 + J  0.2097  OHMS
+                 CONTRIBUTIONS:  MSB-1             11.332 KA      ANG:   -81.73
+
+  B-T3B-PRI      3P Duty:   11.309 KA AT  -81.58 DEG (  81.49 MVA)  X/R:     6.55
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0311 + J  0.2101  OHMS
+                 CONTRIBUTIONS:  MSB-1             11.309 KA      ANG:   -81.58
+
+  BUS-PLUG#1     3P Duty:   16.815 KA AT  -71.84 DEG (  17.47 MVA)  X/R:     2.86
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0064 + J  0.0196  OHMS
+                 CONTRIBUTIONS:  FACIL-BUSDUCT     16.815 KA      ANG:   -71.84
+
+  BUS-PLUG#2     3P Duty:    8.026 KA AT  -47.02 DEG (   8.34 MVA)  X/R:     1.02
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0294 + J  0.0316  OHMS
+                 CONTRIBUTIONS:  BUS-PLUG#1         8.026 KA      ANG:   -47.02
+
+  CRITICAL-LD    3P Duty:   20.495 KA AT  -81.29 DEG (  21.30 MVA)  X/R:     6.45
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0026 + J  0.0167  OHMS
+                 CONTRIBUTIONS:  B-B-0099          20.495 KA      ANG:   -81.29
+Jun 04, 2008     08:58:04                THREE PHASE 30 CYCLES DUTY PAGE    2
+                                                                                 
+                                                                                 
+                                                                                 
+  
+   T H R E E   P H A S E   30   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  CRT-PNL-#1     3P Duty:   18.740 KA AT  -74.03 DEG (  19.47 MVA)  X/R:     3.40
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0051 + J  0.0178  OHMS
+                 CBL-0067        CRITICAL-LD       18.740 KA      ANG:   -74.03
+
+  CRT-PNL-#2     3P Duty:   18.740 KA AT  -74.03 DEG (  19.47 MVA)  X/R:     3.40
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0051 + J  0.0178  OHMS
+                 CBL-0068        CRITICAL-LD       18.740 KA      ANG:   -74.03
+
+  CRT-PNL-#3     3P Duty:   18.740 KA AT  -74.03 DEG (  19.47 MVA)  X/R:     3.40
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0051 + J  0.0178  OHMS
+                 CBL-0069        CRITICAL-LD       18.740 KA      ANG:   -74.03
+
+  DIST-PNL-A     3P Duty:   20.097 KA AT  -80.53 DEG (  20.89 MVA)  X/R:     5.91
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0028 + J  0.0170  OHMS
+                 CONTRIBUTIONS:  SUB-2A            20.097 KA      ANG:   -80.53
+
+  DRIVE-BUS      3P Duty:    3.040 KA AT  -74.32 DEG (   2.53 MVA)  X/R:     3.56
+                 VOLTAGE:    480.   EQUIV. IMPEDANCE=  0.0246 + J  0.0878  OHMS
+                 CBL-0052        B-B-0093           3.040 KA      ANG:   105.68
+
+  FACIL-BUSDUCT  3P Duty:   18.395 KA AT  -77.36 DEG (  19.12 MVA)  X/R:     4.26
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0041 + J  0.0184  OHMS
+                 CBL-0053        SUB-2B            18.395 KA      ANG:   -77.36
+
+  LTG-PNL-#1     3P Duty:   19.672 KA AT  -78.08 DEG (  20.44 MVA)  X/R:     4.64
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0036 + J  0.0172  OHMS
+                 CBL-0061        DIST-PNL-A        19.672 KA      ANG:   -78.08
+
+  LTG-PNL-#2     3P Duty:    7.956 KA AT  -36.86 DEG (   8.27 MVA)  X/R:     0.73
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0348 + J  0.0261  OHMS
+                 CBL-0062        DIST-PNL-A         7.956 KA      ANG:   -36.86
+
+  LTG-PNL-#3     3P Duty:    7.707 KA AT  -39.19 DEG (   8.01 MVA)  X/R:     0.79
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0348 + J  0.0284  OHMS
+                 CBL-0063        DIST-PNL-A         7.707 KA      ANG:   -39.19
+
+  LTG-PNL-#4     3P Duty:    7.956 KA AT  -36.86 DEG (   8.27 MVA)  X/R:     0.73
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0348 + J  0.0261  OHMS
+                 CBL-0064        DIST-PNL-A         7.956 KA      ANG:   -36.86
+Jun 04, 2008     08:58:04                THREE PHASE 30 CYCLES DUTY PAGE    3
+                                                                                 
+                                                                                 
+                                                                                 
+  
+   T H R E E   P H A S E   30   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  LTG-PNL-#5     3P Duty:    8.006 KA AT  -36.94 DEG (   8.32 MVA)  X/R:     0.73
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0346 + J  0.0260  OHMS
+                 CBL-0065        DIST-PNL-A         8.006 KA      ANG:   -36.94
+
+  LTG-PNL-#6     3P Duty:    7.152 KA AT  -44.09 DEG (   7.43 MVA)  X/R:     0.95
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0348 + J  0.0337  OHMS
+                 CBL-0066        DIST-PNL-A         7.152 KA      ANG:   -44.09
+
+  MACH-#1        3P Duty:    9.016 KA AT  -37.46 DEG (   9.37 MVA)  X/R:     0.71
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0305 + J  0.0234  OHMS
+                 CBL-0055        BUS-PLUG#1         9.016 KA      ANG:   -37.46
+
+  MACH-#2        3P Duty:    5.401 KA AT  -33.47 DEG (   5.61 MVA)  X/R:     0.63
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0535 + J  0.0354  OHMS
+                 CBL-0057        BUS-PLUG#2         5.401 KA      ANG:   -33.47
+
+  MCC#1A         3P Duty:   15.191 KA AT  -79.48 DEG (  12.63 MVA)  X/R:     5.72
+                 VOLTAGE:    480.   EQUIV. IMPEDANCE=  0.0033 + J  0.0179  OHMS
+                 CONTRIBUTIONS:  SUB-3A            15.191 KA      ANG:   -79.48
+
+  MCC#1B         3P Duty:   15.161 KA AT  -79.40 DEG (  12.61 MVA)  X/R:     5.61
+                 VOLTAGE:    480.   EQUIV. IMPEDANCE=  0.0034 + J  0.0180  OHMS
+                 CONTRIBUTIONS:  SUB-3B            15.161 KA      ANG:   -79.40
+
+  MCC#2A         3P Duty:   19.239 KA AT  -79.16 DEG (  19.99 MVA)  X/R:     5.43
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0034 + J  0.0177  OHMS
+                 CONTRIBUTIONS:  SUB-2B            19.239 KA      ANG:   -79.16
+
+  MSB-1          3P Duty:   11.847 KA AT  -85.50 DEG (  85.36 MVA)  X/R:    14.68
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0159 + J  0.2021  OHMS
+                 CBL-008         B-GEN-1            1.195 KA      ANG:    91.53
+                 CBL-009         B-GEN-2            1.195 KA      ANG:    91.52
+                 CBL-002         T1-SEC             9.461 KA      ANG:   -84.75
+
+  PANEL-C        3P Duty:    3.756 KA AT  -69.10 DEG (   1.35 MVA)  X/R:     2.61
+                 VOLTAGE:    208.   EQUIV. IMPEDANCE=  0.0114 + J  0.0299  OHMS
+                 CBL-0023        B-T7-SEC           3.756 KA      ANG:   110.90
+Jun 04, 2008     08:58:04                THREE PHASE 30 CYCLES DUTY PAGE    4
+                                                                                 
+                                                                                 
+                                                                                 
+  
+   T H R E E   P H A S E   30   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  PNL-300        3P Duty:   18.186 KA AT  -74.14 DEG (  18.90 MVA)  X/R:     3.45
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0052 + J  0.0183  OHMS
+                 CONTRIBUTIONS:  MCC#2A            18.186 KA      ANG:   -74.14
+
+  PNL-EX         3P Duty:    7.023 KA AT  -73.84 DEG (   2.53 MVA)  X/R:     3.43
+                 VOLTAGE:    208.   EQUIV. IMPEDANCE=  0.0048 + J  0.0164  OHMS
+                 CBL-0016        B-T8-SEC           7.023 KA      ANG:   106.16
+
+  SHOP           3P Duty:   10.470 KA AT  -74.18 DEG (   8.70 MVA)  X/R:     3.49
+                 VOLTAGE:    480.   EQUIV. IMPEDANCE=  0.0072 + J  0.0255  OHMS
+                 CBL-0078        B-T-SHOP-SEC      10.470 KA      ANG:   -74.18
+
+  SUB-2A         3P Duty:   21.045 KA AT  -82.35 DEG (  21.87 MVA)  X/R:     7.40
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0022 + J  0.0163  OHMS
+                 CONTRIBUTIONS:  B-T2A-PRI         21.045 KA      ANG:    97.65
+
+  SUB-2B         3P Duty:   21.048 KA AT  -82.35 DEG (  21.87 MVA)  X/R:     7.49
+                 VOLTAGE:    600.   EQUIV. IMPEDANCE=  0.0022 + J  0.0163  OHMS
+                 CONTRIBUTIONS:  B-T2B-PRI         21.048 KA      ANG:  -262.35
+
+  SUB-3A         3P Duty:   15.572 KA AT  -80.33 DEG (  12.95 MVA)  X/R:     6.12
+                 VOLTAGE:    480.   EQUIV. IMPEDANCE=  0.0030 + J  0.0175  OHMS
+                 CONTRIBUTIONS:  B-T3A-PRI         15.572 KA      ANG:  -260.33
+
+  SUB-3B         3P Duty:   15.567 KA AT  -80.31 DEG (  12.94 MVA)  X/R:     6.07
+                 VOLTAGE:    480.   EQUIV. IMPEDANCE=  0.0030 + J  0.0175  OHMS
+                 CONTRIBUTIONS:  B-T3B-PRI         15.567 KA      ANG:    99.69
+
+  T1-PRI         3P Duty:    7.969 KA AT  -82.43 DEG ( 345.05 MVA)  X/R:     8.05
+                 VOLTAGE:  25000.   EQUIV. IMPEDANCE=  0.2387 + J  1.7955  OHMS
+                 CBL-001         UTIL SWGR          7.639 KA      ANG:  -262.19
+                 T1              T1-SEC             0.331 KA      ANG:    92.04
+
+  T1-SEC         3P Duty:   11.866 KA AT  -85.52 DEG (  85.49 MVA)  X/R:    14.65
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0158 + J  0.2018  OHMS
+                 T1              T1-PRI             9.480 KA      ANG:  -264.78
+                 CBL-002         MSB-1              2.389 KA      ANG:    91.53
+Jun 04, 2008     08:58:04                THREE PHASE 30 CYCLES DUTY PAGE    5
+                                                                                 
+                                                                                 
+                                                                                 
+  
+   T H R E E   P H A S E   30   C Y C L E S   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  UTIL SWGR      3P Duty:    8.012 KA AT  -83.08 DEG ( 346.93 MVA)  X/R:     8.68
+                 VOLTAGE:  25000.   EQUIV. IMPEDANCE=  0.2169 + J  1.7884  OHMS
+                 CONTRIBUTIONS:  U-MAX-CONTRIB      7.682 KA      ANG:   -82.87
+                 CBL-001         T1-PRI             0.331 KA      ANG:   -87.93

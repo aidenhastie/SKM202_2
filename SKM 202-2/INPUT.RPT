@@ -1,0 +1,470 @@
+
+ 
+ 
+ 
+ 
+ 
+ Arc Flash Example
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ Jun 04, 2008     08:58:04                                              Page 1
+ ------------------------------------------------------------------------------
+  ALL INFORMATION PRESENTED IS FOR REVIEW, APPROVAL
+  INTERPRETATION AND APPLICATION BY A REGISTERED ENGINEER ONLY
+  SKM DISCLAIMS ANY RESPONSIBILITY AND LIABILITY RESULTING
+  FROM THE USE AND INTERPRETATION OF THIS SOFTWARE.
+  ------------------------------------------------------------------------------
+  SKM POWER*TOOLS FOR WINDOWS 
+  INPUT DATA REPORT 
+  COPYRIGHT SKM SYSTEMS ANALYSIS, INC. 1995-2008
+ ------------------------------------------------------------------------------
+  ALL PU VALUES ARE EXPRESSED ON A 100 MVA BASE.
+
+  Jun 04, 2008     08:58:04                                              Page 2
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ CBL-001       UTIL SWGR       T1-PRI           1  25000  180.0  FEET     3/0   Aluminum
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.1320 + J  0.0420  Ohms/1000 ft      0.0038 + J  0.0012  PU
+               Z0   Impedance: 0.2098 + J  0.1068  Ohms/1000 ft      0.0060 + J  0.0031  PU
+
+ CBL-0015      MCC#1A          B-T8-PRI         1    480   30.0  FEET     4/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0633 + J  0.0332  Ohms/1000 ft      0.8242 + J  0.4323  PU
+               Z0   Impedance: 0.1006 + J  0.0844  Ohms/1000 ft        1.31 + J    1.10  PU
+
+ CBL-0016      B-T8-SEC        PNL-EX           1    208   10.0  FEET     500     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0276 + J  0.0311  Ohms/1000 ft      0.6379 + J  0.7188  PU
+               Z0   Impedance: 0.0438 + J  0.0833  Ohms/1000 ft        1.01 + J    1.93  PU
+
+ CBL-0018      SUB-2B          MCC#2A           3    600  105.0  FEET     400     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0342 + J  0.0392  Ohms/1000 ft      0.3325 + J  0.3811  PU
+               Z0   Impedance: 0.0543 + J  0.0997  Ohms/1000 ft      0.5279 + J  0.9693  PU
+
+ CBL-0019      SUB-2A          ATS#1-NORM       2    600   10.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0368 + J  0.0393  Ohms/1000 ft      0.0511 + J  0.0546  PU
+               Z0   Impedance: 0.0585 + J  0.0999  Ohms/1000 ft      0.0813 + J  0.1388  PU
+
+ CBL-002       T1-SEC          MSB-1            1   4160   15.0  FEET    1000     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.0135 + J  0.0344  Ohms/1000 ft      0.0012 + J  0.0030  PU
+               Z0   Impedance: 0.0194 + J  0.0850  Ohms/1000 ft      0.0017 + J  0.0074  PU
+
+ CBL-0021      MCC#2A          PNL-300          1    600   18.0  FEET     2/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1010 + J  0.0355  Ohms/1000 ft      0.5050 + J  0.1775  PU
+               Z0   Impedance: 0.1605 + J  0.0903  Ohms/1000 ft      0.8025 + J  0.4515  PU
+
+ CBL-0022      PNL-300         B-T7-PRI         1    600   10.0  FEET       6     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.5100 + J  0.0457  Ohms/1000 ft        1.42 + J  0.1269  PU
+               Z0   Impedance: 0.8123 + J  0.1163  Ohms/1000 ft        2.26 + J  0.3231  PU
+
+ CBL-0023      B-T7-SEC        PANEL-C          1    208   10.0  FEET     3/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0766 + J  0.0346  Ohms/1000 ft        1.77 + J  0.7997  PU
+               Z0   Impedance: 0.1217 + J  0.0880  Ohms/1000 ft        2.81 + J    2.03  PU
+
+
+  Jun 04, 2008     08:58:04                                              Page 3
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ CBL-0024      5KV MCC#1       B-PUMP#3         1   4160   50.0  FEET     1/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.1270 + J  0.0360  Ohms/1000 ft      0.0367 + J  0.0104  PU
+               Z0   Impedance: 0.2019 + J  0.0916  Ohms/1000 ft      0.0583 + J  0.0265  PU
+
+ CBL-0025      5KV MCC#1       B-PUMP#4         1   4160   50.0  FEET     1/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.1270 + J  0.0360  Ohms/1000 ft      0.0367 + J  0.0104  PU
+               Z0   Impedance: 0.2019 + J  0.0916  Ohms/1000 ft      0.0583 + J  0.0265  PU
+
+ CBL-0026      5KV MCC#1       B-PUMP#5         1   4160   50.0  FEET     1/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.1270 + J  0.0360  Ohms/1000 ft      0.0367 + J  0.0104  PU
+               Z0   Impedance: 0.2019 + J  0.0916  Ohms/1000 ft      0.0583 + J  0.0265  PU
+
+ CBL-004       MSB-1           5KV MCC#1        1   4160   40.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.0368 + J  0.0393  Ohms/1000 ft      0.0085 + J  0.0091  PU
+               Z0   Impedance: 0.0585 + J  0.0999  Ohms/1000 ft      0.0135 + J  0.0231  PU
+
+ CBL-0051      MCC#1B          B-B-0091         1    480   30.0  FEET     4/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0633 + J  0.0332  Ohms/1000 ft      0.8242 + J  0.4323  PU
+               Z0   Impedance: 0.1006 + J  0.0844  Ohms/1000 ft        1.31 + J    1.10  PU
+
+ CBL-0052      B-B-0093        DRIVE-BUS        1    480   10.0  FEET     500     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0276 + J  0.0311  Ohms/1000 ft      0.1198 + J  0.1350  PU
+               Z0   Impedance: 0.0438 + J  0.0833  Ohms/1000 ft      0.1901 + J  0.3615  PU
+
+ CBL-0053      SUB-2B          FACIL-BUSDUCT    2    600  105.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0368 + J  0.0393  Ohms/1000 ft      0.5367 + J  0.5731  PU
+               Z0   Impedance: 0.0585 + J  0.0999  Ohms/1000 ft      0.8531 + J    1.46  PU
+
+ CBL-0054      FACIL-BUSDUCT   BUS-PLUG#1       1    600  100.0  FEET     600     Copper
+               Duct Material:       Busway     Insulation Type:      Epoxy     Insulation Class:    Class B
+               +/-  Impedance: 0.0230 + J  0.0120  Ohms/1000 ft      0.6389 + J  0.3333  PU
+               Z0   Impedance: 0.5750 + J  0.3000  Ohms/1000 ft       15.97 + J    8.33  PU
+
+ CBL-0055      BUS-PLUG#1      MACH-#1          1    600   75.0  FEET       4     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.3210 + J  0.0506  Ohms/1000 ft        6.69 + J    1.05  PU
+               Z0   Impedance: 0.4960 + J  0.1287  Ohms/1000 ft       10.33 + J    2.68  PU
+
+
+  Jun 04, 2008     08:58:04                                              Page 4
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ CBL-0056      BUS-PLUG#1      BUS-PLUG#2       1    600 1000.0  FEET     600     Copper
+               Duct Material:       Busway     Insulation Type:      Epoxy     Insulation Class:    Class B
+               +/-  Impedance: 0.0230 + J  0.0120  Ohms/1000 ft        6.39 + J    3.33  PU
+               Z0   Impedance: 0.5750 + J  0.3000  Ohms/1000 ft      159.72 + J   83.33  PU
+
+ CBL-0057      BUS-PLUG#2      MACH-#2          1    600   75.0  FEET       4     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.3210 + J  0.0506  Ohms/1000 ft        6.69 + J    1.05  PU
+               Z0   Impedance: 0.4960 + J  0.1287  Ohms/1000 ft       10.33 + J    2.68  PU
+
+ CBL-0058      B-B-0099        CRITICAL-LD      2    600   10.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0368 + J  0.0393  Ohms/1000 ft      0.0511 + J  0.0546  PU
+               Z0   Impedance: 0.0585 + J  0.0999  Ohms/1000 ft      0.0813 + J  0.1388  PU
+
+ CBL-0059      B-B-0102        ATS#1-EMERG      2    600  150.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0368 + J  0.0393  Ohms/1000 ft      0.7667 + J  0.8187  PU
+               Z0   Impedance: 0.0585 + J  0.0999  Ohms/1000 ft        1.22 + J    2.08  PU
+
+ CBL-006       MSB-1           B-T2A-PRI        1   4160   15.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.0368 + J  0.0328  Ohms/1000 ft      0.0032 + J  0.0028  PU
+               Z0   Impedance: 0.0585 + J  0.0834  Ohms/1000 ft      0.0051 + J  0.0072  PU
+
+ CBL-0060      SUB-2A          DIST-PNL-A       2    600   35.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0368 + J  0.0393  Ohms/1000 ft      0.1789 + J  0.1910  PU
+               Z0   Impedance: 0.0585 + J  0.0999  Ohms/1000 ft      0.2844 + J  0.4856  PU
+
+ CBL-0061      DIST-PNL-A      LTG-PNL-#1       1    600    5.0  FEET       1     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1600 + J  0.0456  Ohms/1000 ft      0.2222 + J  0.0633  PU
+               Z0   Impedance: 0.2543 + J  0.1160  Ohms/1000 ft      0.3532 + J  0.1611  PU
+
+ CBL-0062      DIST-PNL-A      LTG-PNL-#2       1    600  200.0  FEET       1     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1600 + J  0.0456  Ohms/1000 ft        8.89 + J    2.53  PU
+               Z0   Impedance: 0.2543 + J  0.1160  Ohms/1000 ft       14.13 + J    6.44  PU
+
+ CBL-0063      DIST-PNL-A      LTG-PNL-#3       1    600  200.0  FEET       1     Copper
+               Duct Material:     Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1600 + J  0.0570  Ohms/1000 ft        8.89 + J    3.17  PU
+               Z0   Impedance: 0.5042 + J  0.1403  Ohms/1000 ft       28.01 + J    7.79  PU
+
+
+  Jun 04, 2008     08:58:04                                              Page 5
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ CBL-0064      DIST-PNL-A      LTG-PNL-#4       1    600  200.0  FEET       1     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1600 + J  0.0456  Ohms/1000 ft        8.89 + J    2.53  PU
+               Z0   Impedance: 0.2543 + J  0.1160  Ohms/1000 ft       14.13 + J    6.44  PU
+
+ CBL-0065      DIST-PNL-A      LTG-PNL-#5       1    600  250.0  FEET     1/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THHN
+               +/-  Impedance: 0.1270 + J  0.0360  Ohms/1000 ft        8.82 + J    2.50  PU
+               Z0   Impedance: 0.2019 + J  0.0916  Ohms/1000 ft       14.02 + J    6.36  PU
+
+ CBL-0066      DIST-PNL-A      LTG-PNL-#6       1    600  250.0  FEET     1/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:       XLPE     Insulation Class:        R90
+               +/-  Impedance: 0.1278 + J  0.0668  Ohms/1000 ft        8.88 + J    4.64  PU
+               Z0   Impedance: 0.2032 + J  0.1698  Ohms/1000 ft       14.11 + J   11.79  PU
+
+ CBL-0067      CRITICAL-LD     CRT-PNL-#1       1    600   25.0  FEET     2/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1010 + J  0.0426  Ohms/1000 ft      0.7014 + J  0.2958  PU
+               Z0   Impedance: 0.1605 + J  0.1083  Ohms/1000 ft        1.11 + J  0.7521  PU
+
+ CBL-0068      CRITICAL-LD     CRT-PNL-#2       1    600   25.0  FEET     2/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1010 + J  0.0426  Ohms/1000 ft      0.7014 + J  0.2958  PU
+               Z0   Impedance: 0.1605 + J  0.1083  Ohms/1000 ft        1.11 + J  0.7521  PU
+
+ CBL-0069      CRITICAL-LD     CRT-PNL-#3       1    600   25.0  FEET     2/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.1010 + J  0.0426  Ohms/1000 ft      0.7014 + J  0.2958  PU
+               Z0   Impedance: 0.1605 + J  0.1083  Ohms/1000 ft        1.11 + J  0.7521  PU
+
+ CBL-007       MSB-1           B-T2B-PRI        1   4160   12.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.0368 + J  0.0328  Ohms/1000 ft      0.0026 + J  0.0023  PU
+               Z0   Impedance: 0.0585 + J  0.0834  Ohms/1000 ft      0.0041 + J  0.0058  PU
+
+ CBL-0074      MCC#2A          B-BLWR#1         1    600   57.0  FEET     250     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0541 + J  0.0330  Ohms/1000 ft      0.8566 + J  0.5225  PU
+               Z0   Impedance: 0.0860 + J  0.0839  Ohms/1000 ft        1.36 + J    1.33  PU
+
+ CBL-0075      MCC#1A          B-BLWR#2         1    480   57.0  FEET     250     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0541 + J  0.0330  Ohms/1000 ft        1.34 + J  0.8164  PU
+               Z0   Impedance: 0.0860 + J  0.0839  Ohms/1000 ft        2.13 + J    2.08  PU
+
+
+  Jun 04, 2008     08:58:04                                              Page 6
+ 
+ 
+ 
+
+                                           FEEDER  INPUT  DATA   
+ ===============================================================================================================
+ CABLE         FEEDER FROM     FEEDER TO       QTY  VOLTS   LENGTH            FEEDER 
+ NAME          NAME            NAME            /PH  L-L                   SIZE       TYPE 
+ ===============================================================================================================
+ CBL-0076      MCC#1B          B-BLWR#3         1    480   57.0  FEET     250     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0541 + J  0.0330  Ohms/1000 ft        1.34 + J  0.8164  PU
+               Z0   Impedance: 0.0860 + J  0.0839  Ohms/1000 ft        2.13 + J    2.08  PU
+
+ CBL-0078      B-T-SHOP-SEC    SHOP             2    480    8.0  FEET     250     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0541 + J  0.0396  Ohms/1000 ft      0.0939 + J  0.0688  PU
+               Z0   Impedance: 0.0860 + J  0.1007  Ohms/1000 ft      0.1493 + J  0.1748  PU
+
+ CBL-008       MSB-1           B-GEN-1          1   4160   40.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.0368 + J  0.0393  Ohms/1000 ft      0.0085 + J  0.0091  PU
+               Z0   Impedance: 0.0585 + J  0.0999  Ohms/1000 ft      0.0135 + J  0.0231  PU
+
+ CBL-009       MSB-1           B-GEN-2          1   4160   35.0  FEET     350     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.0368 + J  0.0393  Ohms/1000 ft      0.0074 + J  0.0079  PU
+               Z0   Impedance: 0.0585 + J  0.0999  Ohms/1000 ft      0.0118 + J  0.0202  PU
+
+ CBL-011       MSB-1           B-T3B-PRI        1   4160  240.0  FEET     4/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.0633 + J  0.0332  Ohms/1000 ft      0.0878 + J  0.0460  PU
+               Z0   Impedance: 0.1006 + J  0.0844  Ohms/1000 ft      0.1395 + J  0.1170  PU
+
+ CBL-012       MSB-1           B-T3A-PRI        1   4160  230.0  FEET     4/0     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.0633 + J  0.0332  Ohms/1000 ft      0.0841 + J  0.0441  PU
+               Z0   Impedance: 0.1006 + J  0.0844  Ohms/1000 ft      0.1337 + J  0.1122  PU
+
+ CBL-013       SUB-3A          MCC#1A           3    480   30.0  FEET     400     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0342 + J  0.0392  Ohms/1000 ft      0.1484 + J  0.1701  PU
+               Z0   Impedance: 0.0543 + J  0.0997  Ohms/1000 ft      0.2357 + J  0.4327  PU
+
+ CBL-014       SUB-3B          MCC#1B           3    480   32.0  FEET     400     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        PVC     Insulation Class:       THWN
+               +/-  Impedance: 0.0342 + J  0.0392  Ohms/1000 ft      0.1583 + J  0.1815  PU
+               Z0   Impedance: 0.0543 + J  0.0997  Ohms/1000 ft      0.2514 + J  0.4616  PU
+
+ CBL-015       MSB-1           B-T-SHOP-PRI     1   4160  325.0  FEET       4     Copper
+               Duct Material: Non-Magnetic     Insulation Type:        EPR     Insulation Class:         MV
+               +/-  Impedance: 0.3210 + J  0.0506  Ohms/1000 ft      0.6028 + J  0.0950  PU
+               Z0   Impedance: 0.4960 + J  0.1287  Ohms/1000 ft      0.9315 + J  0.2417  PU
+
+
+  Jun 04, 2008     08:58:04                                              Page 7
+ 
+ 
+ 
+
+                            TRANSFORMER  INPUT  DATA
+ =============================================================================================
+ TRANSFORMER    PRIMARY RECORD      VOLTS   * SECONDARY RECORD    VOLTS   FULL-LOAD    NOMINAL
+ NAME           NO NAME             L-L       NO NAME             L-L     KVA          KVA   
+ =============================================================================================
+ T-7            B-T7-PRI       D   600.00   B-T7-SEC       YG    208.00   45.00        45.00
+                Pos. Seq. Z%:    0.977 + J   2.84    (Zpu  21.73 + j  63.03 )    Shell Type
+                Zero Seq. Z%:    0.977 + J   2.84    (Sec  21.73 + j  63.03 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+ T-8            B-T8-PRI       D   480.00   B-T8-SEC       YG    208.00  150.00       150.00
+                Pos. Seq. Z%:     1.21 + J   4.35    (Zpu   8.10 + j  29.03 )    Shell Type
+                Zero Seq. Z%:     1.21 + J   4.35    (Sec   8.10 + j  29.03 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+ T-SHOP         B-T-SHOP-PRI   D  4160.00   B-T-SHOP-SEC   YG    480.00  300.00       300.00
+                Pos. Seq. Z%:    0.702 + J   2.92    (Zpu   2.34 + j   9.72 )    Shell Type
+                Zero Seq. Z%:    0.702 + J   2.92    (Sec   2.34 + j   9.72 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+ T1             T1-PRI         D  25000.0   T1-SEC         YG   4160.00 5000.00      5000.00
+                Pos. Seq. Z%:    0.460 + J   5.79    (Zpu  0.092 + j   1.16 )    Shell Type
+                Zero Seq. Z%:    0.460 + J   5.79    (Sec  208.2 + j   1.16 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+ Secondary Neutral Z:    12.01 + J  0.000 Ohms
+
+ T12            B-B-0091       D   480.00   B-B-0093       YG    480.00  150.00       150.00
+                Pos. Seq. Z%:     1.24 + J   4.46    (Zpu   8.29 + j  29.73 )    Shell Type
+                Zero Seq. Z%:     1.24 + J   4.46    (Sec   8.29 + j  29.73 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+ T2A            B-T2A-PRI      D  4160.00   SUB-2A         YG    600.00 1500.00      1500.00
+                Pos. Seq. Z%:    0.770 + J   5.04    (Zpu  0.513 + j   3.36 )    Shell Type
+                Zero Seq. Z%:    0.770 + J   5.04    (Sec  0.513 + j   3.36 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+
+  Jun 04, 2008     08:58:04                                              Page 8
+ 
+ 
+ 
+
+                            TRANSFORMER  INPUT  DATA
+ =============================================================================================
+ TRANSFORMER    PRIMARY RECORD      VOLTS   * SECONDARY RECORD    VOLTS   FULL-LOAD    NOMINAL
+ NAME           NO NAME             L-L       NO NAME             L-L     KVA          KVA   
+ =============================================================================================
+ T2B            B-T2B-PRI      D  4160.00   SUB-2B         YG    600.00 1500.00      1500.00
+                Pos. Seq. Z%:    0.770 + J   5.04    (Zpu  0.513 + j   3.36 )    Shell Type
+                Zero Seq. Z%:    0.770 + J   5.04    (Sec  0.513 + j   3.36 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+
+ T3A            B-T3A-PRI      D  4160.00   SUB-3A         YG    480.00 1000.00      1000.00
+                Pos. Seq. Z%:     1.12 + J   6.40    (Zpu   1.12 + j   6.40 )    Shell Type
+                Zero Seq. Z%:     1.12 + J   6.40    (Sec  72136 + j   6.40 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+ Secondary Neutral Z:    55.40 + J  0.000 Ohms
+
+ T3B            B-T3B-PRI      D  4160.00   SUB-3B         YG    480.00 1000.00      1000.00
+                Pos. Seq. Z%:     1.12 + J   6.40    (Zpu   1.12 + j   6.40 )    Shell Type
+                Zero Seq. Z%:     1.12 + J   6.40    (Sec  72169 + j   6.40 Pri  Open)
+                Taps  Pri. 0.000 %  Sec. 0.000 %  Phase Shift (Pri. Leading Sec.):  30.00 Deg.
+ Secondary Neutral Z:    55.43 + J  0.000 Ohms
+
+
+  Jun 04, 2008     08:58:04                                              Page 9
+ 
+ 
+ 
+
+                        GENERATION  CONTRIBUTION  DATA
+ =====================================================================================
+ BUS            CONTRIBUTION    VOLTAGE         
+ NAME           NAME               L-L     MVA      X"d    X/R
+ =====================================================================================
+ B-B-0102       GEN-3            600.00  0.625   0.1500    22.62
+                   KG:  0.9386  xdsat:    1.60  Excitation Limit:    1.30  Ik -   ON 
+                   Pos  Sequence Impedance (100 MVA Base)   1.06 + J   24.00 PU 
+ B-GEN-1        GEN-1           4160.00   2.50   0.1895    25.20
+                   Neutral impedance   12.00 + J 0.00000 Ohms 
+                   KG:  0.8979  xdsat:    3.78  Excitation Limit:    1.30  Ik -   ON 
+                   Pos  Sequence Impedance (100 MVA Base) 0.3008 + J    7.58 PU 
+ B-GEN-2        GEN-2           4160.00   2.50   0.1895    25.20
+                   Neutral impedance   12.00 + J 0.00000 Ohms 
+                   KG:  0.8979  xdsat:    3.78  Excitation Limit:    1.30  Ik -   ON 
+                   Pos  Sequence Impedance (100 MVA Base) 0.3008 + J    7.58 PU 
+ UTIL SWGR      U-MAX-CONTRIB   25000.0  332.64
+                   Three Phase           Contribution:    7682.00 AMPS        8.00
+                   Single Line to Ground Contribution:    6783.00 AMPS        8.00
+                   Pos  Sequence Impedance (100 MVA Base)  0.0373 + J   0.2983 PU 
+                   Zero Sequence Impedance (100 MVA Base)  0.0521 + J   0.4169 PU 
+
+
+  Jun 04, 2008     08:58:04                                              Page 10
+ 
+ 
+ 
+
+                             MOTOR  CONTRIBUTION  DATA  
+ =====================================================================================
+ BUS            CONTRIBUTION      VOLTAGE    BASE                           Motor    
+ NAME           NAME                L-L      kVA         X"d    X/R         Number   
+ =====================================================================================
+ B-BLWR#1       BLWR#1               600  188.74        0.167    12.7  1.00
+                   Pos  Sequence Impedance (100 MVA Base)    6.96 + j   88.48 PU 
+
+ B-BLWR#2       BLWR#2               480  188.74        0.167    12.7  1.00
+                   Pos  Sequence Impedance (100 MVA Base)    6.96 + j   88.48 PU 
+
+ B-BLWR#3       BLWR#3               480  188.74        0.167    12.7  1.00
+                   Pos  Sequence Impedance (100 MVA Base)    6.96 + j   88.48 PU 
+
+ B-PUMP#3       M-PUMP#3            4160  460.84        0.133    19.3  1.00
+                   Pos  Sequence Impedance (100 MVA Base)    1.49 + j   28.86 PU 
+
+ B-PUMP#4       M-PUMP#4            4160  460.84        0.167    19.3  1.00
+                   Pos  Sequence Impedance (100 MVA Base)    1.87 + j   36.24 PU 
+
+ B-PUMP#5       M-PUMP#5            4160  460.84        0.167    19.3  1.00
+                   Pos  Sequence Impedance (100 MVA Base)    1.87 + j   36.24 PU 
+
+ MCC#1A         MCC1A-LS<50HP        480   10.00        0.167    2.61  8.00
+                   Pos  Sequence Impedance (100 MVA Base)   80.07 + j  208.75 PU 
+
+ MCC#1A         MCC1A-LS>50HP        480   75.00        0.167    7.10  2.00
+                   Pos  Sequence Impedance (100 MVA Base)   15.67 + j  111.33 PU 
+
+ MCC#1B         MCC1B-LS<50HP        480   15.00        0.167    2.60  5.00
+                   Pos  Sequence Impedance (100 MVA Base)   85.74 + j  222.67 PU 
+
+ MCC#2A         MCC2A-LS<50HP        600   10.00        0.167    2.61  8.00
+                   Pos  Sequence Impedance (100 MVA Base)   80.07 + j  208.75 PU 
+
+
+  Jun 04, 2008     08:58:04                                              Page 11
+ 
+ 
+ 
+
+                             MOTOR  CONTRIBUTION  DATA  
+ =====================================================================================
+ BUS            CONTRIBUTION      VOLTAGE    BASE                           Motor    
+ NAME           NAME                L-L      kVA         X"d    X/R         Number   
+ =====================================================================================
+ MCC#2A         MCC2A-LS>50HP        600   75.00        0.167    7.10  2.00
+                   Pos  Sequence Impedance (100 MVA Base)   15.67 + j  111.33 PU 
+

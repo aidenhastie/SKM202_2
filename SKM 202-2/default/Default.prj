@@ -1,0 +1,51 @@
+[ProjectDatabase]
+Version=6.5.06302008
+[Library]
+DemandLoadLibrary=C:\PTW32\LIB\ANSI.DLD
+ProtectionLibrary=C:\PTW32\LIB\PTW.LIB
+[Application]
+Sizing=0
+[TCC]
+AutoUpdateAF=0
+[One-Line]
+ColorUser0=0
+ColorUser1=128
+ColorUser2=32768
+ColorUser3=4194304
+ColorUser4=8388736
+ColorUser5=16512
+ColorUser6=8421376
+ColorUser7=4259584
+ColorBackground=16777215
+ColorSelected=16711680
+ColorOutOfService=12632256
+ColorDevEvalFailure=255
+NotEnergized=5353120
+Color3Phase=11350459
+DataStateComplete=0
+DataStateVerified=0
+DataStateEstimated=33023
+DataStateIncomplete=4259584
+FontDeviceName=Times New Roman,Regular,10
+FontDataBlock=Times New Roman,Regular,10
+FontTextBlock=Times New Roman,Regular,10
+BusThickness=1
+LineThickness=0
+OnelineSave=0
+GridX=3
+GridY=3
+[Database]
+LastVersion=0
+[Report Viewer]
+ShowHeader=1
+ReportViewerTitle=SKM Systems Analysis, Inc.
+ReportViewerPicPath=C:\PTW32\bin\Resource\skm.bmp
+ReportViewerPicPosX=7
+ReportViewerPicPosY=0
+ReportViewerPicSizeX=50
+ReportViewerPicSizeY=50
+BodyFont=-17,0,0,0,700,0,0,0,2,3,2,1,2,PIXymbolsExtended
+BodyMarginTop=0.382
+BodyMarginBottom=0.382
+BodyMarginLeft=0.243
+BodyMarginRight=0.243

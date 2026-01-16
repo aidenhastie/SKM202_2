@@ -1,0 +1,245 @@
+Jun 04, 2008     08:58:04               UNBALANCED LOW VOLTAGE DUTY PAGE    1
+                                                                                 
+                                                                                 
+                                                                                 
+  
+                  U N B A L A N C E D   F A U L T   R E P O R T
+                    (FOR APPLICATION OF LOW VOLTAGE BREAKERS)
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+   LOCATION     FAULT      KA     X/R  EQUIVALENT (PU)  ASYM. KA AT 0.5 CYCLES 
+   VOLTAGE      DUTIES    (RMS)        FAULT IMPEDANCE  * MAX. RMS  AVG. RMS *  
+ ==============================================================================
+
+ BUS-PLUG#1     3P Duty:  18.563    3. Z1=   5.1837        20.526    19.557
+               SLG DUTY:   9.331    1. Z2=   5.1683         9.363
+    600. VOLTS    LN/LN:  16.100       Z0=  21.7624
+              LN/LN/GND: 17.791 (  6.014 GND RETURN KA)
+
+ BUS-PLUG#2     3P Duty:   8.330    1. Z1=  11.5511         8.347     8.339
+               SLG DUTY:   1.290    1. Z2=  11.5388         1.290
+    600. VOLTS    LN/LN:   7.218       Z0= 201.6433
+              LN/LN/GND:  7.323 (  0.696 GND RETURN KA)
+
+ CRITICAL-LD    3P Duty:  21.561    6. Z1=   4.4629        28.567    25.195
+               SLG DUTY:  22.897    6. Z2=   4.4451        29.971
+    600. VOLTS    LN/LN:  18.710       Z0=   3.7008
+              LN/LN/GND: 22.473 ( 24.303 GND RETURN KA)
+
+ CRT-PNL-#1     3P Duty:  19.610    3. Z1=   4.9070        22.485    21.073
+               SLG DUTY:  19.878    3. Z2=   4.8894        22.227
+    600. VOLTS    LN/LN:  17.013       Z0=   4.7418
+              LN/LN/GND: 20.294 ( 20.058 GND RETURN KA)
+
+ CRT-PNL-#2     3P Duty:  19.610    3. Z1=   4.9070        22.485    21.073
+               SLG DUTY:  19.878    3. Z2=   4.8894        22.227
+    600. VOLTS    LN/LN:  17.013       Z0=   4.7418
+              LN/LN/GND: 20.294 ( 20.058 GND RETURN KA)
+
+ CRT-PNL-#3     3P Duty:  19.610    3. Z1=   4.9070        22.485    21.073
+               SLG DUTY:  19.878    3. Z2=   4.8894        22.227
+    600. VOLTS    LN/LN:  17.013       Z0=   4.7418
+              LN/LN/GND: 20.294 ( 20.058 GND RETURN KA)
+
+ DIST-PNL-A     3P Duty:  21.120    6. Z1=   4.5562        27.462    24.401
+               SLG DUTY:  22.169    6. Z2=   4.5383        28.410
+    600. VOLTS    LN/LN:  18.326       Z0=   3.9285
+              LN/LN/GND: 21.900 ( 23.230 GND RETURN KA)
+
+ DRIVE-BUS      3P Duty:   3.107    4. Z1=  38.7116         3.599     3.358
+               SLG DUTY:   3.320    4. Z2=  38.6965         3.845
+    480. VOLTS    LN/LN:   2.691       Z0=  31.2661
+              LN/LN/GND:  3.227 (  3.564 GND RETURN KA)
+Jun 04, 2008     08:58:04               UNBALANCED LOW VOLTAGE DUTY PAGE    2
+                                                                                 
+                                                                                 
+                                                                                 
+  
+                  U N B A L A N C E D   F A U L T   R E P O R T
+                    (FOR APPLICATION OF LOW VOLTAGE BREAKERS)
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+   LOCATION     FAULT      KA     X/R  EQUIVALENT (PU)  ASYM. KA AT 0.5 CYCLES 
+   VOLTAGE      DUTIES    (RMS)        FAULT IMPEDANCE  * MAX. RMS  AVG. RMS *  
+ ==============================================================================
+
+ FACIL-BUSDUCT  3P Duty:  20.550    4. Z1=   4.6826        24.812    22.733
+               SLG DUTY:  20.110    4. Z2=   4.6670        23.889
+    600. VOLTS    LN/LN:  17.826       Z0=   5.0080
+              LN/LN/GND: 20.584 ( 19.621 GND RETURN KA)
+
+ LTG-PNL-#1     3P Duty:  20.646    5. Z1=   4.6608        25.419    23.098
+               SLG DUTY:  21.435    4. Z2=   4.6430        25.803
+    600. VOLTS    LN/LN:  17.914       Z0=   4.1698
+              LN/LN/GND: 21.450 ( 22.189 GND RETURN KA)
+
+ LTG-PNL-#2     3P Duty:   8.057    1. Z1=  11.9428         8.059     8.058
+               SLG DUTY:   6.873    1. Z2=  11.9307         6.874
+    600. VOLTS    LN/LN:   6.981       Z0=  18.1298
+              LN/LN/GND:  7.645 (  5.987 GND RETURN KA)
+
+ LTG-PNL-#3     3P Duty:   7.807    1. Z1=  12.3259         7.810     7.808
+               SLG DUTY:   5.234    1. Z2=  12.3133         5.234
+    600. VOLTS    LN/LN:   6.764       Z0=  31.0724
+              LN/LN/GND:  7.468 (  3.897 GND RETURN KA)
+
+ LTG-PNL-#4     3P Duty:   8.057    1. Z1=  11.9428         8.059     8.058
+               SLG DUTY:   6.873    1. Z2=  11.9307         6.874
+    600. VOLTS    LN/LN:   6.981       Z0=  18.1298
+              LN/LN/GND:  7.645 (  5.987 GND RETURN KA)
+
+ LTG-PNL-#5     3P Duty:   8.109    1. Z1=  11.8670         8.110     8.109
+               SLG DUTY:   6.921    1. Z2=  11.8549         6.922
+    600. VOLTS    LN/LN:   7.026       Z0=  17.9945
+              LN/LN/GND:  7.698 (  6.030 GND RETURN KA)
+
+ LTG-PNL-#6     3P Duty:   7.246    1. Z1=  13.2806         7.255     7.250
+               SLG DUTY:   5.997    1. Z2=  13.2669         6.007
+    600. VOLTS    LN/LN:   6.278       Z0=  21.6065
+              LN/LN/GND:  6.682 (  5.109 GND RETURN KA)
+
+ MACH-#1        3P Duty:   9.343    1. Z1=  10.2996         9.344     9.343
+               SLG DUTY:   5.508    1. Z2=  10.2891         5.508
+    600. VOLTS    LN/LN:   8.095       Z0=  31.8816
+              LN/LN/GND:  8.478 (  3.898 GND RETURN KA)
+Jun 04, 2008     08:58:04               UNBALANCED LOW VOLTAGE DUTY PAGE    3
+                                                                                 
+                                                                                 
+                                                                                 
+  
+                  U N B A L A N C E D   F A U L T   R E P O R T
+                    (FOR APPLICATION OF LOW VOLTAGE BREAKERS)
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+   LOCATION     FAULT      KA     X/R  EQUIVALENT (PU)  ASYM. KA AT 0.5 CYCLES 
+   VOLTAGE      DUTIES    (RMS)        FAULT IMPEDANCE  * MAX. RMS  AVG. RMS *  
+ ==============================================================================
+
+ MACH-#2        3P Duty:   5.509    1. Z1=  17.4677         5.509     5.509
+               SLG DUTY:   1.169    1. Z2=  17.4578         1.169
+    600. VOLTS    LN/LN:   4.772       Z0= 212.0157
+              LN/LN/GND:  4.806 (  0.654 GND RETURN KA)
+
+ MCC#1A         3P Duty:  17.940    6. Z1=   6.7046        23.165    20.641
+               SLG DUTY:   0.005    0. Z2=   6.6906         0.005
+    480. VOLTS    LN/LN:  15.553       Z0= INFINITE
+              LN/LN/GND: 15.554 (  0.002 GND RETURN KA)
+
+ MCC#1B         3P Duty:  17.009    6. Z1=   7.0716        21.870    19.520
+               SLG DUTY:   0.005    0. Z2=   7.0563         0.005
+    480. VOLTS    LN/LN:  14.746       Z0= INFINITE
+              LN/LN/GND: 14.747 (  0.002 GND RETURN KA)
+
+ MCC#2A         3P Duty:  21.965    5. Z1=   4.3809        28.035    25.098
+               SLG DUTY:  21.874    5. Z2=   4.3655        27.305
+    600. VOLTS    LN/LN:  19.055       Z0=   4.4538
+              LN/LN/GND: 22.207 ( 21.703 GND RETURN KA)
+
+ PANEL-C        3P Duty:   3.787    3. Z1=  73.2950         4.114     3.952
+               SLG DUTY:   3.853    3. Z2=  73.2800         4.190
+    208. VOLTS    LN/LN:   3.280       Z0=  69.5363
+              LN/LN/GND:  3.815 (  3.921 GND RETURN KA)
+
+ PNL-300        3P Duty:  20.589    3. Z1=   4.6735        23.693    22.169
+               SLG DUTY:  19.982    3. Z2=   4.6583        22.450
+    600. VOLTS    LN/LN:  17.860       Z0=   5.1251
+              LN/LN/GND: 20.754 ( 19.335 GND RETURN KA)
+
+ PNL-EX         3P Duty:   7.244    3. Z1=  38.3150         8.326     7.795
+               SLG DUTY:   7.648    3. Z2=  38.3012         8.783
+    208. VOLTS    LN/LN:   6.275       Z0=  32.2629
+              LN/LN/GND:  7.470 (  8.096 GND RETURN KA)
+
+ SHOP           3P Duty:  10.682    3. Z1=  11.2602        12.319    11.515
+               SLG DUTY:  11.034    4. Z2=  11.2426        12.836
+    480. VOLTS    LN/LN:   9.258       Z0=  10.2054
+              LN/LN/GND: 10.761 ( 11.389 GND RETURN KA)
+Jun 04, 2008     08:58:04               UNBALANCED LOW VOLTAGE DUTY PAGE    4
+                                                                                 
+                                                                                 
+                                                                                 
+  
+                  U N B A L A N C E D   F A U L T   R E P O R T
+                    (FOR APPLICATION OF LOW VOLTAGE BREAKERS)
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+   LOCATION     FAULT      KA     X/R  EQUIVALENT (PU)  ASYM. KA AT 0.5 CYCLES 
+   VOLTAGE      DUTIES    (RMS)        FAULT IMPEDANCE  * MAX. RMS  AVG. RMS *  
+ ==============================================================================
+
+ SUB-2A         3P Duty:  22.172    7. Z1=   4.3400        30.204    26.354
+               SLG DUTY:  23.933    7. Z2=   4.3222        32.368
+    600. VOLTS    LN/LN:  19.241       Z0=   3.4000
+              LN/LN/GND: 23.273 ( 25.881 GND RETURN KA)
+
+ SUB-2B         3P Duty:  23.940    7. Z1=   4.0195        32.686    28.495
+               SLG DUTY:  25.271    7. Z2=   4.0038        34.218
+    600. VOLTS    LN/LN:  20.773       Z0=   3.4000
+              LN/LN/GND: 24.769 ( 26.649 GND RETURN KA)
+
+ SUB-3A         3P Duty:  18.336    6. Z1=   6.5598        24.023    21.282
+               SLG DUTY:   0.005    0. Z2=   6.5458         0.005
+    480. VOLTS    LN/LN:  15.896       Z0= INFINITE
+              LN/LN/GND: 15.898 (  0.002 GND RETURN KA)
+
+ SUB-3B         3P Duty:  17.436    6. Z1=   6.8983        22.803    20.215
+               SLG DUTY:   0.005    0. Z2=   6.8829         0.005
+    480. VOLTS    LN/LN:  15.117       Z0= INFINITE
+              LN/LN/GND: 15.118 (  0.002 GND RETURN KA)
+Jun 04, 2008     08:58:04               UNBALANCED LOW VOLTAGE DUTY PAGE    5
+                                                                                 
+                                                                                 
+                                                                                 
+  
+                  F A U L T   S T U D Y   S U M M A R Y
+                 (FOR APPLICATION OF LOW VOLTAGE BREAKERS)
+                       PRE FAULT VOLTAGE: 1.0000
+                       MODEL TRANSFORMER TAPS: NO 
+   BUS RECORD      VOLTAGE  A V A I L A B L E   F A U L T   D U T I E S  (KA)
+    NO NAME          L-L      3 PHASE      X/R    LINE/GRND      X/R
+ ==============================================================================
+
+ BUS-PLUG#1          600.     18.563       2.86      9.331       1.10
+ BUS-PLUG#2          600.      8.330       1.02      1.290       0.58
+ CRITICAL-LD         600.     21.561       6.45     22.897       6.10
+ CRT-PNL-#1          600.     19.610       3.40     19.878       3.02
+ CRT-PNL-#2          600.     19.610       3.40     19.878       3.02
+  
+ CRT-PNL-#3          600.     19.610       3.40     19.878       3.02
+ DIST-PNL-A          600.     21.120       5.91     22.169       5.53
+ DRIVE-BUS           480.      3.107       3.56      3.320       3.55
+ FACIL-BUSDUCT       600.     20.550       4.26     20.110       3.97
+ LTG-PNL-#1          600.     20.646       4.64     21.435       4.21
+  
+ LTG-PNL-#2          600.      8.057       0.73      6.873       0.71
+ LTG-PNL-#3          600.      7.807       0.79      5.234       0.56
+ LTG-PNL-#4          600.      8.057       0.73      6.873       0.71
+ LTG-PNL-#5          600.      8.109       0.73      6.921       0.71
+ LTG-PNL-#6          600.      7.246       0.95      5.997       0.99
+  
+ MACH-#1             600.      9.343       0.71      5.508       0.62
+ MACH-#2             600.      5.509       0.63      1.169       0.54
+ MCC#1A              480.     17.940       5.72      0.005       0.01
+ MCC#1B              480.     17.009       5.61      0.005       0.01
+ MCC#2A              600.     21.965       5.43     21.874       4.92
+  
+ PANEL-C             208.      3.787       2.61      3.853       2.62
+ PNL-300             600.     20.589       3.45     19.982       3.09
+ PNL-EX              208.      7.244       3.43      7.648       3.42
+ SHOP                480.     10.682       3.49     11.034       3.62
+ SUB-2A              600.     22.172       7.40     23.933       7.14
+  
+ SUB-2B              600.     23.940       7.49     25.271       7.18
+ SUB-3A              480.     18.336       6.12      0.005       0.01
+ SUB-3B              480.     17.436       6.07      0.005       0.01
+
+   42 FAULTED BUSES,   70 BRANCHES,   15 CONTRIBUTIONS
+ UNBALANCED FAULTS REQUESTED
+
+ *** SHORT CIRCUIT STUDY COMPLETE ***
+
+   57 FAULTED BUSES,   59 BRANCHES,   15 CONTRIBUTIONS

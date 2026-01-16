@@ -1,0 +1,148 @@
+Jun 04, 2008     08:58:04                THREE PHASE MOMENTARY DUTY PAGE    1
+                                                                                 
+                                                                                 
+                                                                                 
+  
+      T H R E E   P H A S E   M O M E N T A R Y   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  5KV MCC#1      E/Z:     14.653 KA AT  -85.07 DEG ( 105.58 MVA)  X/R:    13.36
+                 SYM*1.6:   23.445 KA       MOMENTARY BASED ON X/R:   21.977 KA
+                 SYM*2.7:   39.564 KA           CREST BASED ON X/R:   37.102 KA
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0141 + J  0.1633  OHMS
+                 CBL-0025        B-PUMP#4           0.319 KA      ANG:    93.01
+                 CBL-0026        B-PUMP#5           0.319 KA      ANG:    93.01
+                 CBL-0024        B-PUMP#3           0.400 KA      ANG:    93.02
+                 CBL-004         MSB-1             13.617 KA      ANG:   -84.93
+
+  B-T-SHOP-PRI   E/Z:     11.254 KA AT  -56.71 DEG (  81.09 MVA)  X/R:     1.54
+                 SYM*1.6:   18.006 KA       MOMENTARY BASED ON X/R:   11.445 KA
+                 SYM*2.7:   30.386 KA           CREST BASED ON X/R:   17.999 KA
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.1171 + J  0.1784  OHMS
+                 T-SHOP          B-T-SHOP-SEC       0.000 KA      ANG:  -225.20
+                 CBL-015         MSB-1             11.254 KA      ANG:   -56.71
+
+  B-T3A-PRI      E/Z:     14.010 KA AT  -80.97 DEG ( 100.94 MVA)  X/R:     6.72
+                 SYM*1.6:   22.415 KA       MOMENTARY BASED ON X/R:   18.719 KA
+                 SYM*2.7:   37.826 KA           CREST BASED ON X/R:   32.227 KA
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0269 + J  0.1693  OHMS
+                 T3A             SUB-3A             0.237 KA      ANG:    98.72
+                 CBL-012         MSB-1             13.772 KA      ANG:   -80.96
+
+  B-T3B-PRI      E/Z:     13.965 KA AT  -80.73 DEG ( 100.63 MVA)  X/R:     6.55
+                 SYM*1.6:   22.345 KA       MOMENTARY BASED ON X/R:   18.559 KA
+                 SYM*2.7:   37.707 KA           CREST BASED ON X/R:   31.973 KA
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0277 + J  0.1697  OHMS
+                 T3B             SUB-3B             0.151 KA      ANG:    98.71
+                 CBL-011         MSB-1             13.814 KA      ANG:   -80.73
+
+  BUS-PLUG#1     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  BUS-PLUG#2     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  CRITICAL-LD    VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+Jun 04, 2008     08:58:04                THREE PHASE MOMENTARY DUTY PAGE    2
+                                                                                 
+                                                                                 
+                                                                                 
+  
+      T H R E E   P H A S E   M O M E N T A R Y   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  CRT-PNL-#1     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  CRT-PNL-#2     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  CRT-PNL-#3     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  DIST-PNL-A     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  DRIVE-BUS      VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  FACIL-BUSDUCT  VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#1     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#2     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#3     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#4     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#5     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#6     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  MACH-#1        VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  MACH-#2        VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  MCC#1A         VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  MCC#1B         VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  MCC#2A         VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  MSB-1          E/Z:     14.785 KA AT  -85.47 DEG ( 106.53 MVA)  X/R:    14.68
+                 SYM*1.6:   23.655 KA       MOMENTARY BASED ON X/R:   22.439 KA
+                 SYM*2.7:   39.918 KA           CREST BASED ON X/R:   37.789 KA
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0128 + J  0.1619  OHMS
+                 CBL-008         B-GEN-1            1.827 KA      ANG:    92.33
+                 CBL-009         B-GEN-2            1.828 KA      ANG:    92.33
+                 CBL-007         B-T2B-PRI          0.250 KA      ANG:  -261.38
+                 CBL-011         B-T3B-PRI          0.151 KA      ANG:  -261.24
+                 CBL-012         B-T3A-PRI          0.237 KA      ANG:  -261.21
+                 CBL-002         T1-SEC             9.461 KA      ANG:   -84.75
+Jun 04, 2008     08:58:04                THREE PHASE MOMENTARY DUTY PAGE    3
+                                                                                 
+                                                                                 
+                                                                                 
+  
+      T H R E E   P H A S E   M O M E N T A R Y   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+                 CONTRIBUTIONS TO  MSB-1          (CONTINUED)
+                 CBL-004         5KV MCC#1          1.037 KA      ANG:    93.05
+
+  PANEL-C        VOLTAGE:    208.  ( SEE LOW VOLTAGE REPORT )
+
+  PNL-300        VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  PNL-EX         VOLTAGE:    208.  ( SEE LOW VOLTAGE REPORT )
+
+  SHOP           VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  SUB-2A         VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  SUB-2B         VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  SUB-3A         VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  SUB-3B         VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  T1-PRI         E/Z:      8.250 KA AT  -82.50 DEG ( 357.23 MVA)  X/R:     8.05
+                 SYM*1.6:   13.200 KA       MOMENTARY BASED ON X/R:   11.419 KA
+                 SYM*2.7:   22.275 KA           CREST BASED ON X/R:   19.563 KA
+                 VOLTAGE:  25000.   EQUIV. IMPEDANCE=  0.2285 + J  1.7346  OHMS
+                 CBL-001         UTIL SWGR          7.639 KA      ANG:  -262.19
+                 T1              T1-SEC             0.612 KA      ANG:    93.65
+
+  T1-SEC         E/Z:     14.798 KA AT  -85.49 DEG ( 106.63 MVA)  X/R:    14.65
+                 SYM*1.6:   23.677 KA       MOMENTARY BASED ON X/R:   22.455 KA
+                 SYM*2.7:   39.956 KA           CREST BASED ON X/R:   37.817 KA
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0128 + J  0.1618  OHMS
+                 T1              T1-PRI             9.480 KA      ANG:  -264.78
+                 CBL-002         MSB-1              5.320 KA      ANG:    93.26
+
+  UTIL SWGR      E/Z:      8.293 KA AT  -83.13 DEG ( 359.11 MVA)  X/R:     8.68
+                 SYM*1.6:   13.269 KA       MOMENTARY BASED ON X/R:   11.639 KA
+                 SYM*2.7:   22.392 KA           CREST BASED ON X/R:   19.895 KA
+                 VOLTAGE:  25000.   EQUIV. IMPEDANCE=  0.2083 + J  1.7279  OHMS
+                 CONTRIBUTIONS:  U-MAX-CONTRIB      7.682 KA      ANG:   -82.87
+                 CBL-001         T1-PRI             0.612 KA      ANG:   -86.29

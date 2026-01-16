@@ -1,0 +1,267 @@
+Jun 04, 2008     08:58:04             THREE PHASE INTERRUPTING DUTY PAGE    1
+                                                                                 
+                                                                                 
+                                                                                 
+  
+   T H R E E   P H A S E   I N T E R R U P T I N G   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+                          NACD OPTION:  INTERPOLATED
+ ==============================================================================
+
+  5KV MCC#1      E/Z:     13.633 KA AT  -85.17 DEG (  98.23 MVA)  X/R:    13.34
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0148 + J  0.1755  OHMS
+                 CBL-0025        B-PUMP#4           0.127 KA      ANG:    92.98
+                 CBL-0026        B-PUMP#5           0.127 KA      ANG:    92.98
+                 CBL-0024        B-PUMP#3           0.160 KA      ANG:    92.99
+                 CBL-004         MSB-1             13.218 KA      ANG:   -85.11
+
+                 GENERATOR NAME -- AT BUS --   KA    VOLTS PU  LOCAL/REMOTE
+             GEN-1                           1.810     0.01         L
+             GEN-2                           1.811     0.01         L
+             U-MAX-CONTRIB                   9.373     0.80         R
+                 TOTAL REMOTE:     9.373 KA  NACD RATIO:  0.6875
+
+                                 SYM2     SYM3     SYM5     SYM8
+                 MULT. FACT:    1.000    1.000    1.000    1.021
+                 DUTY (KA) :   13.633   13.633   13.633   13.915
+
+                                 TOT2     TOT3     TOT5     TOT8
+                 MULT. FACT:    1.294    1.116    1.032    1.004
+                 DUTY (KA) :   17.645   15.218   14.074   13.687
+                 CONTRIBUTIONS:  GEN-1              1.830 KA      ANG:   -87.73
+                 CONTRIBUTIONS:  GEN-2              1.830 KA      ANG:   -87.73
+                 CONTRIBUTIONS:  M-PUMP#3           0.160 KA      ANG:   -87.04
+                 CONTRIBUTIONS:  M-PUMP#4           0.127 KA      ANG:   -87.04
+                 CONTRIBUTIONS:  M-PUMP#5           0.127 KA      ANG:   -87.04
+
+  B-T-SHOP-PRI   E/Z:     10.723 KA AT  -58.27 DEG (  77.26 MVA)  X/R:     1.64
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.1178 + J  0.1905  OHMS
+                 CONTRIBUTIONS:  MSB-1             10.723 KA      ANG:   -58.27
+
+                 GENERATOR NAME -- AT BUS --   KA    VOLTS PU  LOCAL/REMOTE
+             GEN-1                           1.424     0.47         L
+             GEN-2                           1.424     0.47         L
+             U-MAX-CONTRIB                   7.374     0.86         R
+                 TOTAL REMOTE:     7.374 KA  NACD RATIO:  0.6877
+
+                                 SYM2     SYM3     SYM5     SYM8
+                 MULT. FACT:    1.000    1.000    1.000    1.000
+                 DUTY (KA) :   10.723   10.723   10.723   10.723
+
+                                 TOT2     TOT3     TOT5     TOT8
+                 MULT. FACT:    1.007    1.000    1.000    1.000
+                 DUTY (KA) :   10.802   10.723   10.723   10.723
+Jun 04, 2008     08:58:04             THREE PHASE INTERRUPTING DUTY PAGE    2
+                                                                                 
+                                                                                 
+                                                                                 
+  
+      T H R E E   P H A S E   I N T E R R U P U T I N G   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  B-T3A-PRI      E/Z:     13.073 KA AT  -81.29 DEG (  94.20 MVA)  X/R:     6.94
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0278 + J  0.1816  OHMS
+                 T3A             SUB-3A             0.089 KA      ANG:    96.41
+                 CBL-012         MSB-1             12.984 KA      ANG:   -81.27
+
+                 GENERATOR NAME -- AT BUS --   KA    VOLTS PU  LOCAL/REMOTE
+             GEN-1                           1.736     0.09         L
+             GEN-2                           1.736     0.09         L
+             U-MAX-CONTRIB                   8.987     0.81         R
+                 TOTAL REMOTE:     8.987 KA  NACD RATIO:  0.6875
+
+                                 SYM2     SYM3     SYM5     SYM8
+                 MULT. FACT:    1.000    1.000    1.000    1.000
+                 DUTY (KA) :   13.073   13.073   13.073   13.073
+
+                                 TOT2     TOT3     TOT5     TOT8
+                 MULT. FACT:    1.107    1.009    1.000    1.000
+                 DUTY (KA) :   14.466   13.195   13.073   13.073
+
+  B-T3B-PRI      E/Z:     13.039 KA AT  -81.09 DEG (  93.95 MVA)  X/R:     6.77
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0285 + J  0.1820  OHMS
+                 T3B             SUB-3B             0.051 KA      ANG:    94.92
+                 CBL-011         MSB-1             12.988 KA      ANG:   -81.07
+
+                 GENERATOR NAME -- AT BUS --   KA    VOLTS PU  LOCAL/REMOTE
+             GEN-1                           1.732     0.09         L
+             GEN-2                           1.732     0.09         L
+             U-MAX-CONTRIB                   8.965     0.81         R
+                 TOTAL REMOTE:     8.965 KA  NACD RATIO:  0.6876
+
+                                 SYM2     SYM3     SYM5     SYM8
+                 MULT. FACT:    1.000    1.000    1.000    1.000
+                 DUTY (KA) :   13.039   13.039   13.039   13.039
+
+                                 TOT2     TOT3     TOT5     TOT8
+                 MULT. FACT:    1.101    1.007    1.000    1.000
+                 DUTY (KA) :   14.351   13.129   13.039   13.039
+
+  BUS-PLUG#1     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  BUS-PLUG#2     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  CRITICAL-LD    VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+Jun 04, 2008     08:58:04             THREE PHASE INTERRUPTING DUTY PAGE    3
+                                                                                 
+                                                                                 
+                                                                                 
+  
+      T H R E E   P H A S E   I N T E R R U P U T I N G   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+ ==============================================================================
+
+  CRT-PNL-#1     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  CRT-PNL-#2     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  CRT-PNL-#3     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  DIST-PNL-A     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  DRIVE-BUS      VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  FACIL-BUSDUCT  VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#1     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#2     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#3     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#4     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#5     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  LTG-PNL-#6     VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  MACH-#1        VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  MACH-#2        VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  MCC#1A         VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  MCC#1B         VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  MCC#2A         VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  MSB-1          E/Z:     13.757 KA AT  -85.58 DEG (  99.12 MVA)  X/R:    14.74
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0135 + J  0.1741  OHMS
+                 CBL-008         B-GEN-1            1.827 KA      ANG:    92.33
+                 CBL-009         B-GEN-2            1.828 KA      ANG:    92.33
+                 CBL-007         B-T2B-PRI          0.091 KA      ANG:  -263.69
+                 CBL-011         B-T3B-PRI          0.051 KA      ANG:  -265.06
+                 CBL-012         B-T3A-PRI          0.089 KA      ANG:  -263.56
+                 CBL-002         T1-SEC             9.461 KA      ANG:   -84.75
+                 CBL-004         5KV MCC#1          0.415 KA      ANG:    93.00
+Jun 04, 2008     08:58:04             THREE PHASE INTERRUPTING DUTY PAGE    4
+                                                                                 
+                                                                                 
+                                                                                 
+  
+   T H R E E   P H A S E   I N T E R R U P T I N G   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+                          NACD OPTION:  INTERPOLATED
+ ==============================================================================
+
+                 GENERATOR NAME -- AT BUS --   KA    VOLTS PU  LOCAL/REMOTE
+             GEN-1                           1.827     0.00         L
+             GEN-2                           1.828     0.00         L
+             U-MAX-CONTRIB                   9.461     0.80         R
+                 TOTAL REMOTE:     9.461 KA  NACD RATIO:  0.6877
+
+                                 SYM2     SYM3     SYM5     SYM8
+                 MULT. FACT:    1.000    1.000    1.000    1.028
+                 DUTY (KA) :   13.757   13.757   13.757   14.144
+
+                                 TOT2     TOT3     TOT5     TOT8
+                 MULT. FACT:    1.326    1.142    1.047    1.013
+                 DUTY (KA) :   18.248   15.713   14.408   13.940
+
+  PANEL-C        VOLTAGE:    208.  ( SEE LOW VOLTAGE REPORT )
+
+  PNL-300        VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  PNL-EX         VOLTAGE:    208.  ( SEE LOW VOLTAGE REPORT )
+
+  SHOP           VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  SUB-2A         VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  SUB-2B         VOLTAGE:    600.  ( SEE LOW VOLTAGE REPORT )
+
+  SUB-3A         VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  SUB-3B         VOLTAGE:    480.  ( SEE LOW VOLTAGE REPORT )
+
+  T1-PRI         E/Z:      8.163 KA AT  -82.49 DEG ( 353.47 MVA)  X/R:     8.03
+                 VOLTAGE:  25000.   EQUIV. IMPEDANCE=  0.2311 + J  1.7530  OHMS
+                 CBL-001         UTIL SWGR          7.639 KA      ANG:  -262.19
+                 T1              T1-SEC             0.526 KA      ANG:    93.12
+
+                 GENERATOR NAME -- AT BUS --   KA    VOLTS PU  LOCAL/REMOTE
+             GEN-1                           0.223     0.27         L
+             GEN-2                           0.223     0.27         L
+             U-MAX-CONTRIB                   7.639     0.01         R
+                 TOTAL REMOTE:     7.639 KA  NACD RATIO:  0.9358
+
+                                 SYM2     SYM3     SYM5     SYM8
+                 MULT. FACT:    1.000    1.000    1.000    1.001
+                 DUTY (KA) :    8.163    8.163    8.163    8.170
+Jun 04, 2008     08:58:04             THREE PHASE INTERRUPTING DUTY PAGE    5
+                                                                                 
+                                                                                 
+                                                                                 
+  
+   T H R E E   P H A S E   I N T E R R U P T I N G   D U T Y   R E P O R T
+                          PRE FAULT VOLTAGE: 1.0000
+                          MODEL TRANSFORMER TAPS: NO 
+                          NACD OPTION:  INTERPOLATED
+ ==============================================================================
+
+                                 TOT2     TOT3     TOT5     TOT8
+                 MULT. FACT:    1.148    1.024    1.000    1.000
+                 DUTY (KA) :    9.370    8.357    8.163    8.163
+
+  T1-SEC         E/Z:     13.773 KA AT  -85.59 DEG (  99.24 MVA)  X/R:    14.73
+                 VOLTAGE:   4160.   EQUIV. IMPEDANCE=  0.0134 + J  0.1739  OHMS
+                 T1              T1-PRI             9.480 KA      ANG:  -264.78
+                 CBL-002         MSB-1              4.296 KA      ANG:    92.61
+
+                 GENERATOR NAME -- AT BUS --   KA    VOLTS PU  LOCAL/REMOTE
+             GEN-1                           1.826     0.00         L
+             GEN-2                           1.826     0.00         L
+             U-MAX-CONTRIB                   9.480     0.79         R
+                 TOTAL REMOTE:     9.480 KA  NACD RATIO:  0.6883
+
+                                 SYM2     SYM3     SYM5     SYM8
+                 MULT. FACT:    1.000    1.000    1.000    1.028
+                 DUTY (KA) :   13.773   13.773   13.773   14.160
+
+                                 TOT2     TOT3     TOT5     TOT8
+                 MULT. FACT:    1.326    1.142    1.047    1.013
+                 DUTY (KA) :   18.266   15.728   14.423   13.955
+
+  UTIL SWGR      E/Z:      8.206 KA AT  -83.13 DEG ( 355.35 MVA)  X/R:     8.68
+                 VOLTAGE:  25000.   EQUIV. IMPEDANCE=  0.2104 + J  1.7462  OHMS
+                 CONTRIBUTIONS:  U-MAX-CONTRIB      7.682 KA      ANG:   -82.87
+                 CBL-001         T1-PRI             0.526 KA      ANG:   -86.83
+
+                 GENERATOR NAME -- AT BUS --   KA    VOLTS PU  LOCAL/REMOTE
+             GEN-1                           0.223     0.27         L
+             GEN-2                           0.223     0.27         L
+             U-MAX-CONTRIB                   7.682     0.00         R
+                 TOTAL REMOTE:     7.682 KA  NACD RATIO:  0.9361
+
+                                 SYM2     SYM3     SYM5     SYM8
+                 MULT. FACT:    1.000    1.000    1.000    1.002
+                 DUTY (KA) :    8.206    8.206    8.206    8.221
+
+                                 TOT2     TOT3     TOT5     TOT8
+                 MULT. FACT:    1.169    1.034    1.001    1.000
+                 DUTY (KA) :    9.591    8.483    8.211    8.206
